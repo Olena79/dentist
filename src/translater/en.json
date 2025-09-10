@@ -1,0 +1,124 @@
+{
+	"translation": {
+		"prices": "Prices",
+		"gallery": "Gallery",
+		"contacts": "Contacts",
+		"reviews": "Reviews",
+		"language": "Language",
+		"ua": "UK",
+		"en": "EN",
+
+		"aboutText": "At Lorem Ipsum company, we provide the most reliable placeholder text to elevate your design concepts and simplify your creative process. Our Lorem Ipsum text is more than just space filler; it's a tool for designers to shape their ideas and visualize the final product.",
+		"serviceFilling": "Filling",
+		"serviceProsthetics": "Prosthetics",
+		"serviceImplantation": "Implantation",
+		"serviceWhitening": "Whitening",
+		"serviceCleaning": "Cleaning",
+		"serviceConsultation": "Consultation",
+		"serviceDesc": "Providing structure and a neutral foundation, it allows designers to experiment with different layouts, keeping focus on typography, spacing, and hierarchy.",
+		"priceConsultation": "Consultation - 200 UAH",
+		"review1": "Great service! Lorem Ipsum is pseudo-Latin text.",
+		"chatWelcome": "Glad to welcome you on our site",
+		"appointment_button": "Book an Appointment",
+
+		"home": {
+			"welcome": "A healthy smile is your confidence",
+			"welcome_desc": "Dental Clinic - modern dentistry with care for each patient",
+			"main_desc": "An experienced dentist with 15 years of experience offers a full range of dental services in a comfortable atmosphere.",
+			"main_desc2": "Individual approach, modern equipment and painless treatment.",
+
+			"about_doctor_title": "About the doctor",
+			"about_doctor": "Dr. Oleksandr Potapenko is a qualified dentist with many years of experience in leading clinics in Ukraine and abroad. I specialize in therapeutic dentistry, aesthetic restoration and implantology.",
+			"educ_qualif_title": "Education and qualifications:",
+			"educ_qualif1": "Diploma of Dentistry of Kyiv Medical University",
+			"educ_qualif2": "Advanced training courses in Germany and the USA",
+			"educ_qualif3": "Certificates in implantology and aesthetic dentistry",
+			"educ_qualif4": "Continuous development and study of the latest techniques"
+		},
+		"services": {
+			"services_title": "Services",
+
+			"serviceFilling": "Filling",
+			"serviceFilling_text": "Tooth fillings restore the shape, strength, and function of a tooth damaged by cavities. Modern materials provide an aesthetic and natural look. The procedure is quick and painless thanks to advanced anesthetics.",
+
+			"serviceProsthetics": "Prosthetics",
+			"serviceProsthetics_text": "Prosthetics help replace missing teeth and restore a full smile. We use modern materials that ensure comfort and a natural appearance. Options include both removable and fixed prostheses depending on patient needs.",
+
+			"serviceImplantation": "Implantation",
+			"serviceImplantation_text": "Implantation is a reliable and modern method of replacing missing teeth. A titanium implant integrates into the bone and serves as a strong foundation for a crown. This restores chewing function and smile aesthetics for many years.",
+
+			"serviceWhitening": "Whitening",
+			"serviceWhitening_text": "Professional teeth whitening makes your smile several shades brighter. The procedure is safe for enamel and performed with advanced systems. The results last long with proper dental care.",
+
+			"serviceCleaning": "Cleaning",
+			"serviceCleaning_text": "Professional dental cleaning removes plaque and tartar that cannot be removed at home. It helps prevent cavities and gum disease. After the procedure, teeth feel clean, smooth, and shiny.",
+
+			"serviceConsultation": "Consultation",
+			"serviceConsultation_text": "A dental consultation provides a professional assessment of your oral health. The dentist will answer your questions, create an individual treatment plan, and give preventive recommendations. It is the first step towards a healthy smile."
+		},
+		"aboutUs": {
+			"about_title": "About us",
+			"what_we_use": "The clinic uses:",
+			"equpment": "Modern equipment",
+			"equpment_text": "We use the latest German and Swiss equipment, digital radiography with minimal radiation.",
+			"healing": "Painless treatment",
+			"healing_text": "We use the most effective anesthetics and pain relief methods. Your comfort is our priority.",
+			"approach": "Individual approach",
+			"approach_text": "Each patient is unique. We develop a personal treatment plan taking into account your needs and capabilities.",
+			"guaranty": "Quality guarantee",
+			"guaranty_text": "We provide a guarantee for all types of work. We use only certified materials from leading manufacturers.",
+			"schedule": "Convenient schedule",
+			"schedule_text": "We work at a time convenient for you, including evenings hours and weekends."
+		},
+		"contacts_page": {
+			"address_title": "Address:",
+			"address": "Ukraine, Mukachevo, Myru St. 12",
+			"phone_title": "Tel:",
+			"email_title": "Email:",
+			"booking_form": "Appointment form",
+			"name": "Name",
+			"message": "Message",
+			"send": "Send"
+		},
+		"reviews_page": {
+			"review1_name": "Andriy M.",
+			"review1_text": "I had an implant. The whole process went perfectly - from the consultation to the crown installation. Very pleased with the result!",
+
+			"review2_name": "Olena K.",
+			"review2_text": "For a long time I was afraid of dentists, but here I was pleasantly surprised. Professional approach, modern equipment and absolutely painless treatment. I recommend!",
+
+			"review3_name": "Marina S.",
+			"review3_text": "A wonderful doctor! Quickly and efficiently cured a complex case. Now my whole family is served only here.",
+
+			"review4_name": "Dmytro V.",
+			"review4_text": "I came with an acute toothache. They accepted me without an appointment, quickly anesthetized me and cured me. The prices are adequate, the staff is polite. I definitely recommend!",
+
+			"review5_name": "Oksana T.",
+			"review5_text": "I had teeth whitening done before my wedding. The result exceeded all expectations! My teeth became 6 shades whiter, with absolutely no pain or discomfort. Thank you very much!",
+
+			"review6_name": "Katerina K.",
+			"review6_text": "After pregnancy, I had problems with my gums. Here they not only cured my inflammation, but also taught me how to properly care for my mouth. Now I go for preventive care every six months."
+		},
+		"modal_actions": {
+			"modalR": {
+				"title": "Thank you for your comment!",
+				"desc": "It will appear on our website in a while",
+				"btn": "OK"
+			},
+			"modalC": {
+				"title": "Message sent!",
+				"desc": "The doctor will send you an answer within a day.",
+				"btn": "OK"
+			}
+		},
+		"chat": {
+			"title": "Chat with a dentist",
+			"typing": "Typing...",
+			"answer": "Thank you for your message! We will respond shortly."
+		},
+		"footer": {
+			"text1": "Ukraine, Mukachevo, Myru St. 12 | Tel: +380672222222 | Email: dentist@gmail.com",
+			"text2": "© 2025 Dentist. All rights reserved."
+		}
+	}
+}
